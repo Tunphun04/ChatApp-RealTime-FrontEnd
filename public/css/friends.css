@@ -1,0 +1,203 @@
+.friends-container{
+    display: flex;
+    flex-direction: row;
+}
+.search-users-list{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    border-right: 5px solid #dfdcdc;
+}
+.search-users-list .search-bar{
+    margin-left: 10px;
+    display: flex;
+    align-items: center;
+    
+}
+.search-users-list input{
+     flex: 6;
+   border-radius: 20px;
+   padding-left: 10px;
+   height: 25px;
+   border-color: #289DAA;
+}
+.search-users-list .search-bar button{
+    background-color: transparent;
+    border: none;
+    padding-top: 6px;
+}
+.search-users-list .search-bar i{
+    font-size: 20px;
+    flex: 1;
+    color: #289DAA;
+    
+}
+.search-users-list .search-bar i:hover{
+    cursor: pointer;
+}
+
+.users-groups{
+    display: flex;
+    height: 30px;
+    margin:  10px 10px;
+    
+   
+}
+.users-groups button{
+    border: none;
+    flex: 1;
+    background-color: rgb(40, 157, 170);
+    border-radius: 20px;
+    margin-right: 5px;
+    cursor: pointer;
+    color: white;
+}
+.users-groups button:hover{
+        background-color: rgb(8, 210, 210);
+
+}
+
+
+.search-users-list{
+    flex: 1;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    
+}
+.users-in-search{
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 10px;
+    cursor: pointer;
+}
+.users-in-search .users-in-search-add-friend{
+    height: 25px;
+    margin-right: 10px;
+    background-color: #289DAA;
+    border-color: white;
+
+}
+.users-in-search .users-in-search-added{
+     height: 25px;
+    margin-right: 10px;
+}
+.users-in-search .users-in-search-add-friend:hover{
+    background-color: rgb(8, 210, 210);
+    cursor: pointer;
+}
+
+.users-in-search:hover{
+background-color: #e9e7e7;
+
+}
+.my-friends-list-container{
+    flex:3;
+    display: flex;
+    height: 100vh;
+}
+.my-friends-list {
+  border-right: 5px solid #dfdcdc;
+  background-color: #D6E9FF;
+  flex:1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Tối đa 2 cột */
+  grid-auto-rows: minmax(60px, auto);    /* Mỗi ô cao tối thiểu 60px */
+  gap: 8px;
+
+  max-height: calc(60px * 10 + 9 * 8px + 20px); 
+
+  overflow-y: auto;  
+  padding: 10px;
+  box-sizing: border-box;
+}
+.my-friends-list .my-friends-list-name{
+    height: 60px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+    padding-left: 10px;
+}
+.my-friends-list span{}
+/* Vùng chứa dropdown */
+.custom-dropdown {
+  position: relative;
+  display: flex;
+    flex: 1;
+    justify-content: flex-end;
+    margin-right: 10px;
+    
+}
+
+/* Nút ⋮ */
+.custom-dropdown .custom-button {
+  border: none !important;
+  color: #289DAA !important;
+  font-size: 20px;
+  padding: 0 !important;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.custom-dropdown .custom-button:hover,
+.custom-dropdown .custom-button:focus {
+  box-shadow: 0 0 6px rgba(40, 157, 170, 0.6);
+}
+
+/* Menu chính */
+.custom-dropdown .dropdown-menu {
+ 
+  background-color: #289DAA;
+  border: none;
+  border-radius: 10px;
+  padding: 6px 0;
+  min-width: 140px;
+  margin-top: 6px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Mục trong menu */
+.custom-dropdown .dropdown-item {
+  color: white;
+  padding: 8px 16px;
+  transition: 0.2s;
+  border-radius: 6px;
+}
+
+.custom-dropdown .dropdown-item:hover {
+  background-color: #1f8591;
+  color: #fff;
+}
+
+/* Nếu muốn dropdown bật hướng lên (ở cuối màn hình) */
+.custom-dropdown.dropup .dropdown-menu {
+  bottom: 100%;
+  top: auto;
+  margin-bottom: 6px;
+  box-shadow: 0px -4px 8px rgba(0,0,0,0.2);
+}
+
+
+
+
+/*tam tam*/
+.presence-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-left: 10px;
+}
+
+.presence-dot.online {
+  background-color: #4caf50; /* xanh lá */
+}
+
+.presence-dot.offline {
+  background-color: #ccc; /* xám nhạt */
+}
+
+
+/* tam buger*/
